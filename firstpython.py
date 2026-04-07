@@ -1,3 +1,3 @@
 # Display a test message
 
-print("merhaba, world!")
+print("bonjour, world!")
